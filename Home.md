@@ -8,6 +8,6 @@ Sport Store es un proyecto de e-commerce desarrollado con Laravel, diseñado par
 * Juan Esteban Castro García
 
 ### Contenido
-1. Entregable.
-2. Guía de estilo de programación.
-3. Reglas de programación.
+1. [Entregable.](https://github.com/Castro-1/sportstore/wiki/Entregable)
+2. [Guía de estilo de programación.](https://github.com/Castro-1/sportstore/wiki/Gu%C3%ADa-de-estilo)
+3. [Reglas de programación.](https://github.com/Castro-1/sportstore/wiki/Reglas)

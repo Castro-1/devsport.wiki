@@ -1,6 +1,6 @@
-# Sport Store
+# DevSport
 
-Sport Store es un proyecto de e-commerce desarrollado con Laravel, diseñado para proveer una experiencia excepcional en la compra de artículos deportivos. Sport Store no solo permite a los usuarios adquirir productos de alta calidad a precios bajos, sino que también innova con la integración de un entrenador personalizado basado en inteligencia artificial.
+DevSport es un proyecto de e-commerce desarrollado con Laravel, diseñado para proveer una experiencia excepcional en la compra de artículos deportivos. DevSport no solo permite a los usuarios adquirir productos de alta calidad a precios bajos, sino que también innova con la integración de un entrenador personalizado basado en inteligencia artificial.
 
 ## Integrantes
 * Andrés Prada Rodriguez
